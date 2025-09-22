@@ -1,7 +1,3 @@
-<?php
-include "conexao.php"; 
-
-?>
 
 <!DOCTYPE html>
 <html lang="en">
@@ -29,6 +25,7 @@ include "conexao.php";
         <button type="submit">
  Enviar
 </button>
+
 </form>
 </body>
 </html>
