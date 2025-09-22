@@ -1,5 +1,5 @@
 <?php
-include "conexao.php";
+include "conexao.php"; 
 
 ?>
 
@@ -11,13 +11,23 @@ include "conexao.php";
     <title>Document</title>
 </head>
 <body>
-    <form>
-    <h1>Cadastro</h1>
-        <input type = "text">
-        <input type = "password">
-        <input type = "email">
-        <button type = "submit">
-            Enviar
+   <form>
+    <style>
+        body {
+    font-family: 'Roboto', sans-serif;
+
+        }
+      input {
+            color: green;
+        }
+
+    </style>
+     <h1>Cadastro</h1>
+         <input type="text">
+        <input type="password">
+        <input type="email">
+        <button type="submit">
+ Enviar
 </button>
 </form>
 </body>
