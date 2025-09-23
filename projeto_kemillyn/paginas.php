@@ -5,6 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
    <form>
@@ -14,12 +15,17 @@
 
         }
       input {
-            color: green;
+            color:green;
+            background-color: gray;
+        }
+
+        .kkkkk{
+            background-color: gray; 
         }
 
     </style>
      <h1>Cadastro</h1>
-         <input type="text">
+         <input class="kkkkk" type="text">
         <input type="password">
         <input type="email">
         <button type="submit">
